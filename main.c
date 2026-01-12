@@ -1,19 +1,16 @@
 #include <stdio.h>
 #include <string.h>
 // match String Length
-int stringLength(char guessName[20], char correctName[20])
-{
+int stringLength(char guessName[20], char correctName[20]){
     return strlen(correctName) - strlen(guessName);
 }
 
 // match String Data
-int matchStringData(char guessName[20], char correctName[20])
-{
+int matchStringData(char guessName[20], char correctName[20]){
     return strcmp(guessName, correctName);
 }
 // how
-int howFarAreYou(char guessName[20], char correctName[20])
-{
+int howFarAreYou(char guessName[20], char correctName[20]){
     int matchCount = 0;
     for (int i = 0; i < strlen(correctName); i++)
     {
@@ -27,9 +24,10 @@ int howFarAreYou(char guessName[20], char correctName[20])
         }
         return matchCount;
     }
-    // ask users for their guess/name
-    void askTheName()
-    {
+}
+
+// ask users for their guess/name
+void askTheName(){
         char correctName[20] = "abe";
         char guessName[20];
         printf("\nEnter your Guess: ");
@@ -67,6 +65,6 @@ int howFarAreYou(char guessName[20], char correctName[20])
             }
         }
     }
-    // void
-    // main()
-    // askTheName
+    void main(){
+        askTheName();
+    }
